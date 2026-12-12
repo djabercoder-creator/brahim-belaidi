@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://djabercoder-creator.github.io/brahim-belaidi/sitemap.xml
